@@ -12,7 +12,6 @@
 <h1> หี ควย แตด </h1>
 
 ```lua
-getgenv().antiTsunami = true -- use false if you want to stop use 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/RayVinz/deletetsunami/refs/heads/main/tsunami-delete.lua"))()
 
 -- made by Supphamongkhon Kevin Ray on Facebook
